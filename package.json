@@ -1,0 +1,7 @@
+{
+  "name": "epsilon-academy-site",
+  "private": true,
+  "description": "Static website for Epsilon Academy, Dibrugarh",
+  "scripts": { "build": "node tools/build.mjs" },
+  "devDependencies": { "esbuild": "^0.25.0", "tailwindcss": "^4.1.0" }
+}

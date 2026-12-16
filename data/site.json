@@ -1,0 +1,421 @@
+{
+  "name": "Epsilon Academy",
+  "tagline": "Every solution under one roof.",
+  "slogan": "Clear your concepts, raise your game!",
+  "siteUrl": "",
+  "phone": "+91 7002051787",
+  "whatsapp": "+91 9181851787",
+  "email": "",
+  "instagram": "https://www.instagram.com/epsilon__academy/",
+  "street": "Lubricant House, Opposite State Bank of India, Amolapatty Branch",
+  "locality": "Dibrugarh",
+  "region": "Assam",
+  "postalCode": "786001",
+  "mapQuery": "Lubricant House, Amolapatty, Dibrugarh, Assam 786001",
+  "timings": "Mon – Sat · 7:00 AM – 7:00 PM",
+  "openingHours": "",
+  "posters": [
+    {
+      "img": "",
+      "alt": "",
+      "badge": "Welcome",
+      "title": "Every solution under one roof.",
+      "text": "SEBA, CBSE and AHSEC coaching for Classes 6 to 12 in Amolapatty, Dibrugarh.",
+      "cta": "Explore courses",
+      "link": "courses.html",
+      "fit": "fit",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "img": "",
+      "alt": "",
+      "badge": "Our faculty",
+      "title": "Meet the teachers who will guide you",
+      "text": "Subject specialists for every class and board.",
+      "cta": "See the faculty",
+      "link": "team.html",
+      "fit": "fit",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "img": "",
+      "alt": "",
+      "badge": "Visit us",
+      "title": "Come and see the centre",
+      "text": "Lubricant House, Opposite State Bank of India, Amolapatty Branch, Dibrugarh.",
+      "cta": "Get directions",
+      "link": "contact.html",
+      "fit": "fit",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "hero": [
+    {
+      "img": "assets/img/hero-1.svg",
+      "alt": "Students in a concept class at Epsilon Academy",
+      "title": "Concept classes",
+      "text": "Chapter-wise teaching with worked examples, diagrams and in-class practice."
+    },
+    {
+      "img": "assets/img/hero-2.svg",
+      "alt": "A weekly test in progress at Epsilon Academy",
+      "title": "Weekly tests",
+      "text": "Board-pattern papers and honest feedback after every test."
+    },
+    {
+      "img": "assets/img/hero-3.svg",
+      "alt": "A teacher clearing a student's doubt at Epsilon Academy",
+      "title": "Doubt clearing",
+      "text": "Dedicated hours for questions, so no student is left behind."
+    }
+  ],
+  "promos": [
+    {
+      "badge": "Admissions",
+      "title": "New batches are forming",
+      "text": "Enquire now for Class 6–12 batches in SEBA, CBSE and AHSEC. Seats in each batch are limited so every student gets attention.",
+      "when": "Ask us for dates",
+      "cta": "Enquire on WhatsApp",
+      "link": ""
+    },
+    {
+      "badge": "Test series",
+      "title": "Board-pattern mock tests",
+      "text": "Practise in exam conditions with timed papers and detailed feedback before the boards.",
+      "when": "For Class 10 & 12",
+      "cta": "See test series",
+      "link": "courses.html"
+    },
+    {
+      "badge": "Visit us",
+      "title": "Meet the teachers in person",
+      "text": "Walk in to the centre at Amolapatty, see a classroom and talk to our faculty about the right batch.",
+      "when": "Walk-ins welcome",
+      "cta": "Plan a visit",
+      "link": "contact.html#enquiry"
+    }
+  ],
+  "courses": [
+    {
+      "id": "foundation",
+      "level": "middle",
+      "tag": "SEBA · CBSE",
+      "classes": "Class 6 – 8",
+      "duration": "12 months",
+      "title": "Foundation Batch",
+      "img": "assets/img/course-foundation.svg",
+      "short": "Build rock-solid basics in Maths, Science and English before the board years begin.",
+      "subjects": [
+        "Mathematics",
+        "Science",
+        "English",
+        "Social Science"
+      ],
+      "boards": "SEBA / CBSE",
+      "batch": "Morning & evening batches",
+      "mode": "Classroom",
+      "description": "A concept-first programme for middle-school students. We slow down on the fundamentals, connect them to everyday examples and build the habit of regular practice so that Class 9 feels like a smooth step up.",
+      "highlights": [
+        "Concept-building classes with activity based learning",
+        "Weekly practice sheets and monthly tests",
+        "Regular parent–teacher updates",
+        "Doubt clearing every week"
+      ]
+    },
+    {
+      "id": "secondary",
+      "level": "secondary",
+      "tag": "HSLC · CBSE X",
+      "classes": "Class 9 – 10",
+      "duration": "12 months",
+      "title": "Secondary Board Batch",
+      "img": "assets/img/course-secondary.svg",
+      "short": "Complete syllabus coverage and board-pattern practice for SEBA (HSLC) and CBSE.",
+      "subjects": [
+        "Mathematics",
+        "General Science",
+        "Social Science",
+        "English",
+        "Assamese / Hindi"
+      ],
+      "boards": "SEBA (HSLC) / CBSE",
+      "batch": "Separate SEBA and CBSE batches",
+      "mode": "Classroom",
+      "description": "Focused preparation for the first big board exam. Chapter-wise teaching is followed by board-pattern question practice, previous-year papers and full-length mock tests.",
+      "highlights": [
+        "Complete syllabus with revision cycles",
+        "Previous-year paper discussion",
+        "Full-length mock board exams",
+        "Answer-writing and time-management coaching"
+      ]
+    },
+    {
+      "id": "science",
+      "level": "higher",
+      "tag": "AHSEC · CBSE XII",
+      "classes": "Class 11 – 12",
+      "duration": "24 months",
+      "title": "Higher Secondary – Science",
+      "img": "assets/img/course-science.svg",
+      "short": "Physics, Chemistry, Mathematics and Biology taught by dedicated subject faculty.",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Biology"
+      ],
+      "boards": "AHSEC / CBSE",
+      "batch": "Subject-wise batches",
+      "mode": "Classroom",
+      "description": "A two-year programme that connects class syllabus with the problem-solving skills needed for boards and competitive exams. Numerical practice and concept clarity go hand in hand.",
+      "highlights": [
+        "Subject-wise expert faculty",
+        "Numerical and problem-solving workshops",
+        "Practical and viva guidance",
+        "Chapter tests and term-wise mock exams"
+      ]
+    },
+    {
+      "id": "commerce",
+      "level": "higher",
+      "tag": "AHSEC · CBSE XII",
+      "classes": "Class 11 – 12",
+      "duration": "24 months",
+      "title": "Higher Secondary – Commerce",
+      "img": "assets/img/course-commerce.svg",
+      "short": "Accountancy, Business Studies and Economics with practical, example-driven teaching.",
+      "subjects": [
+        "Accountancy",
+        "Business Studies",
+        "Economics",
+        "Mathematics"
+      ],
+      "boards": "AHSEC / CBSE",
+      "batch": "Morning & evening batches",
+      "mode": "Classroom",
+      "description": "We make accounts and economics simple through worked examples and regular practice, with special focus on presentation of answers for the board exams.",
+      "highlights": [
+        "Step-by-step accountancy problem practice",
+        "Case-study based Business Studies",
+        "Economics concept maps and graphs",
+        "Board-pattern tests"
+      ]
+    },
+    {
+      "id": "arts",
+      "level": "higher",
+      "tag": "AHSEC",
+      "classes": "Class 11 – 12",
+      "duration": "24 months",
+      "title": "Higher Secondary – Arts",
+      "img": "assets/img/course-arts.svg",
+      "short": "Guided coaching in core Arts subjects with answer-writing practice and notes.",
+      "subjects": [
+        "Political Science",
+        "History",
+        "Education",
+        "English"
+      ],
+      "boards": "AHSEC",
+      "batch": "Evening batches",
+      "mode": "Classroom",
+      "description": "Structured notes, discussion-based classes and regular answer-writing practice to help Arts students express ideas clearly and score well.",
+      "highlights": [
+        "Well-organised notes for every chapter",
+        "Answer-writing workshops",
+        "Regular class discussions",
+        "Unit tests and revision schedule"
+      ]
+    },
+    {
+      "id": "entrance",
+      "level": "special",
+      "tag": "Competitive",
+      "classes": "Class 11 – 12 +",
+      "duration": "Flexible",
+      "title": "Entrance Exam Foundation",
+      "img": "assets/img/course-entrance.svg",
+      "short": "Early foundation for JEE, NEET and CUET alongside regular school preparation.",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Biology",
+        "Aptitude"
+      ],
+      "boards": "Competitive",
+      "batch": "Weekend & evening batches",
+      "mode": "Classroom",
+      "description": "A foundation programme that builds the conceptual depth and speed required for national-level entrance exams, running in parallel with board preparation.",
+      "highlights": [
+        "Concept-deep teaching beyond the textbook",
+        "MCQ practice and speed drills",
+        "Periodic mock tests with analysis",
+        "Doubt sessions with faculty"
+      ]
+    },
+    {
+      "id": "english",
+      "level": "special",
+      "tag": "Skill Course",
+      "classes": "All classes",
+      "duration": "3 months",
+      "title": "Spoken English & Communication",
+      "img": "assets/img/course-english.svg",
+      "short": "Speak confidently – vocabulary, grammar, pronunciation and everyday conversation.",
+      "subjects": [
+        "Spoken English",
+        "Grammar",
+        "Public Speaking",
+        "Writing"
+      ],
+      "boards": "Skill-based",
+      "batch": "Short-term batches",
+      "mode": "Classroom",
+      "description": "A practical short course that helps students and young learners overcome hesitation and communicate fluently in English at school, in interviews and in daily life.",
+      "highlights": [
+        "Daily speaking practice",
+        "Vocabulary and grammar in context",
+        "Group discussions and presentations",
+        "Confidence and personality building"
+      ]
+    },
+    {
+      "id": "tests",
+      "level": "special",
+      "tag": "Add-on",
+      "classes": "Class 6 – 12",
+      "duration": "Ongoing",
+      "title": "Test Series & Doubt Clearing",
+      "img": "assets/img/course-tests.svg",
+      "short": "Regular tests, performance review and dedicated doubt sessions to keep you on track.",
+      "subjects": [
+        "Weekly Tests",
+        "Mock Exams",
+        "Doubt Sessions"
+      ],
+      "boards": "SEBA / CBSE / AHSEC",
+      "batch": "As per class",
+      "mode": "Classroom",
+      "description": "Practice is what turns understanding into marks. This add-on gives students a regular test routine, honest feedback and quiet time to clear every doubt.",
+      "highlights": [
+        "Scheduled weekly and monthly tests",
+        "Detailed feedback on every paper",
+        "Dedicated doubt-clearing hours",
+        "Progress tracking for parents"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "id": "t1",
+      "name": "Faculty Name 1",
+      "role": "Founder & Director",
+      "subject": "Mathematics",
+      "qual": "M.Sc., B.Ed.",
+      "exp": "10+ years",
+      "img": "assets/img/team-1.svg",
+      "bio": "Leads Epsilon Academy with a simple belief: when concepts are clear, marks follow. Specialises in Class 9–12 Mathematics.",
+      "skills": [
+        "Algebra",
+        "Calculus",
+        "Board exam strategy"
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "Faculty Name 2",
+      "role": "Senior Faculty",
+      "subject": "Physics",
+      "qual": "M.Sc. Physics",
+      "exp": "8+ years",
+      "img": "assets/img/team-2.svg",
+      "bio": "Makes physics intuitive with real-life examples and plenty of numerical practice for boards and entrance exams.",
+      "skills": [
+        "Mechanics",
+        "Electromagnetism",
+        "Numericals"
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "Faculty Name 3",
+      "role": "Senior Faculty",
+      "subject": "Chemistry",
+      "qual": "M.Sc. Chemistry",
+      "exp": "7+ years",
+      "img": "assets/img/team-3.svg",
+      "bio": "Breaks organic, inorganic and physical chemistry into easy patterns that students actually remember.",
+      "skills": [
+        "Organic",
+        "Physical",
+        "Practical guidance"
+      ]
+    },
+    {
+      "id": "t4",
+      "name": "Faculty Name 4",
+      "role": "Faculty",
+      "subject": "Biology & Science",
+      "qual": "M.Sc. Zoology, B.Ed.",
+      "exp": "6+ years",
+      "img": "assets/img/team-4.svg",
+      "bio": "Brings life sciences alive with diagrams, models and memory techniques for Class 8–12.",
+      "skills": [
+        "Class 8–10 Science",
+        "Biology XI–XII",
+        "Diagrams"
+      ]
+    },
+    {
+      "id": "t5",
+      "name": "Faculty Name 5",
+      "role": "Faculty",
+      "subject": "Commerce",
+      "qual": "M.Com., B.Ed.",
+      "exp": "6+ years",
+      "img": "assets/img/team-5.svg",
+      "bio": "Makes accountancy, business studies and economics simple with solved examples and regular practice.",
+      "skills": [
+        "Accountancy",
+        "Economics",
+        "Business Studies"
+      ]
+    },
+    {
+      "id": "t6",
+      "name": "Faculty Name 6",
+      "role": "Faculty",
+      "subject": "English & Social Science",
+      "qual": "M.A. English, B.Ed.",
+      "exp": "5+ years",
+      "img": "assets/img/team-6.svg",
+      "bio": "Helps students write better, speak with confidence and understand history and civics beyond rote learning.",
+      "skills": [
+        "Spoken English",
+        "Grammar",
+        "Social Science"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Student Name",
+      "info": "Class 10 · SEBA",
+      "text": "The teachers explain every topic until it is completely clear. Weekly tests helped me understand where I was losing marks."
+    },
+    {
+      "name": "Parent Name",
+      "info": "Parent of a Class 8 student",
+      "text": "We saw a real change in confidence within a few months. The updates we receive about progress are very reassuring."
+    },
+    {
+      "name": "Student Name",
+      "info": "Class 12 · AHSEC Science",
+      "text": "Doubt-clearing sessions were a lifesaver during the board preparation. Every question was answered patiently."
+    }
+  ]
+}

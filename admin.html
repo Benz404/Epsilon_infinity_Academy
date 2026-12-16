@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Admin | Epsilon Academy</title>
+<link rel="icon" href="assets/img/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<section id="loginView" class="login">
+  <div class="login-card">
+    <img src="assets/img/logo-128.webp" alt="" width="64" height="64">
+    <h1>Admin sign in</h1>
+    <p class="muted">Only the owner of the GitHub repository can sign in and publish changes.</p>
+    <form id="loginForm" autocomplete="off" novalidate>
+      <label for="repo">GitHub repository</label>
+      <input id="repo" placeholder="your-username/epsilon-academy" required autocomplete="off" spellcheck="false">
+      <label for="branch">Branch</label>
+      <input id="branch" value="main" required autocomplete="off" spellcheck="false">
+      <label for="token">Access token</label>
+      <input id="token" type="password" placeholder="github_pat_…" required autocomplete="off" spellcheck="false">
+      <p class="muted small">Kept only in this browser tab and erased when you sign out. It is never saved in the website files.</p>
+      <p id="loginError" class="alert danger" role="alert" hidden></p>
+      <button class="btn primary" type="submit" id="loginBtn">Sign in</button>
+    </form>
+    <details class="how"><summary>How do I get a token?</summary>
+      <ol><li>GitHub → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+      <li>Repository access: <b>Only select repositories</b> → choose this website’s repository.</li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nothing else.</li>
+      <li>Set a short expiry (for example 30 days), generate, and paste it here.</li></ol></details>
+    <p><a href="index.html">← Back to website</a></p>
+  </div>
+</section>
+
+<div id="panelView" hidden>
+  <header class="bar"><div class="bar-in">
+    <strong>Epsilon Admin</strong><span class="badge" id="repoBadge"></span>
+    <span class="grow"></span>
+    <span class="dirty" id="dirtyFlag" hidden>● Unsaved changes</span>
+    <button class="btn primary" id="saveBtn" type="button"><span class="spin" aria-hidden="true"></span>Publish changes</button>
+    <button class="btn" id="logoutBtn" type="button">Sign out</button>
+  </div></header>
+  <main class="main">
+    <p id="statusBox" class="alert" role="status" aria-live="polite" hidden></p>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" aria-selected="true" aria-controls="tab-posters" id="t-posters" type="button">Posters</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-hero" id="t-hero" type="button" tabindex="-1">Home photos</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-promos" id="t-promos" type="button" tabindex="-1">Promotions</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-team" id="t-team" type="button" tabindex="-1">Faculty</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-courses" id="t-courses" type="button" tabindex="-1">Courses</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-testimonials" id="t-testimonials" type="button" tabindex="-1">Testimonials</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-site" id="t-site" type="button" tabindex="-1">Contact &amp; site</button>
+    </div>
+    <section id="tab-posters" role="tabpanel" aria-labelledby="t-posters"><div class="head"><h2>Posters</h2><button class="btn" data-add="posters" type="button">+ Add poster</button></div><p class="muted">The sliding poster section right under the top banner. Upload any picture (JPG, PNG, WebP, GIF, AVIF, BMP): it is shown whole inside a 16:9 frame, so posters of any shape fit without being cut. Add a heading, details and a button to turn it into a notice, or add a slide with no picture for a text-only notice. Order = slide order. Delete all slides to hide the section. A GIF becomes a still picture.</p><div id="list-posters" class="list"></div></section>
+    <section id="tab-hero" role="tabpanel" aria-labelledby="t-hero" hidden><div class="head"><h2>Home photos</h2></div><p class="muted">Shown as taped photos in “A day at Epsilon”. Three work best. Photos are cropped to 4:3.</p><div id="list-hero" class="list"></div></section>
+    <section id="tab-promos" role="tabpanel" aria-labelledby="t-promos" hidden><div class="head"><h2>Promotions</h2><button class="btn" data-add="promos" type="button">+ Add notice</button></div><p class="muted">Shown on the home page as the “Notice board”. Delete all notices to hide the section. Leave Link empty to send people to WhatsApp, or use https://… or a page like courses.html.</p><div id="list-promos" class="list"></div></section>
+    <section id="tab-team" role="tabpanel" aria-labelledby="t-team" hidden><div class="head"><h2>Faculty</h2><button class="btn" data-add="team" type="button">+ Add faculty</button></div><div id="list-team" class="list"></div></section>
+    <section id="tab-courses" role="tabpanel" aria-labelledby="t-courses" hidden><div class="head"><h2>Courses</h2><button class="btn" data-add="courses" type="button">+ Add course</button></div><div id="list-courses" class="list"></div></section>
+    <section id="tab-testimonials" role="tabpanel" aria-labelledby="t-testimonials" hidden><div class="head"><h2>Testimonials</h2><button class="btn" data-add="testimonials" type="button">+ Add testimonial</button></div><p class="muted">Use real words from real students and parents, with their permission.</p><div id="list-testimonials" class="list"></div></section>
+    <section id="tab-site" role="tabpanel" aria-labelledby="t-site" hidden><div class="head"><h2>Contact &amp; site</h2></div><div id="site-form" class="card"></div></section>
+    <p class="muted small">Publishing rebuilds every page and commits them to GitHub in one step. The live site updates in about a minute.</p>
+  </main>
+</div>
+<script src="js/render.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
