@@ -123,7 +123,8 @@
     var o = {
       '@type': ['EducationalOrganization', 'LocalBusiness'],
       name: d.name,
-      description: 'Tutorial centre for SEBA, CBSE and AHSEC students from Class 6 to 12 in Dibrugarh, Assam.',
+      description: 'Coaching and tuition centre for SEBA, CBSE and AHSEC students from Class 6 to 12 in Amolapatty, Dibrugarh, Assam.',
+      alternateName: [d.name + ' Dibrugarh', 'Best coaching institute in ' + d.locality],
       slogan: d.tagline,
       telephone: '+' + c.phoneRaw,
       address: { '@type': 'PostalAddress', streetAddress: d.street, addressLocality: d.locality, addressRegion: d.region, postalCode: d.postalCode, addressCountry: 'IN' },
@@ -210,7 +211,7 @@
       (d.timings ? '<li><span class="row-ico">' + icon('clock') + T(d.timings) + '</span></li>' : '') +
       '</ul></address></div>' +
       '</div>' +
-      '<div class="foot-bottom"><p>&copy;' + NB + c.year + ' ' + esc(d.name) + '. All rights reserved.</p><p>SEBA · CBSE · AHSEC · Dibrugarh</p></div>' +
+      '<div class="foot-bottom"><p>&copy;' + NB + c.year + ' ' + esc(d.name) + '. All rights reserved.</p><p>SEBA · CBSE · AHSEC · Dibrugarh</p><p class="credit">Created by <a href="https://banajitrajbongshi.netlify.app/" target="_blank" rel="noopener noreferrer">Benz<span class="sr-only"> (opens in a new tab)</span></a></p></div>' +
       '</div></footer>\n' +
       '<nav class="dock" aria-label="Quick contact">' +
       '<a href="' + c.tel + '">' + icon('phone') + '<span>Call</span></a>' +
@@ -255,7 +256,7 @@
   }
 
   function courseCard(x, hl) {
-    hl = hl || 'h3';
+    hl = /^h[1-6]$/.test(hl) ? hl : 'h3'; /* Array.map passes the index here, so only accept a real heading tag */
     var id = sid(x.id);
     return '<li class="card" data-level="' + x.level + '">' +
       '<div class="card-media"><img src="' + safeImg(x.img, 'assets/img/course-foundation.svg') + '" alt="" width="960" height="600" loading="lazy" decoding="async"></div>' +
@@ -288,7 +289,7 @@
   }
 
   function teamCard(x, hl) {
-    hl = hl || 'h3';
+    hl = /^h[1-6]$/.test(hl) ? hl : 'h3';
     var id = sid(x.id);
     return '<li class="card card-person">' +
       '<div class="card-media square"><img src="' + safeImg(x.img, 'assets/img/team-1.svg') + '" alt="Portrait of ' + esc(x.name) + '" width="600" height="600" loading="lazy" decoding="async"></div>' +
@@ -405,13 +406,13 @@
     var body =
       '<section class="vhero on-dark" aria-labelledby="hero-title" data-hero>' +
       '<div class="vhero-media" aria-hidden="true"><video class="vhero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" width="1280" height="720"><source src="assets/video/success-loop.mp4" type="video/mp4"></video><div class="vhero-shade"></div></div>' +
-      '<div class="wrap vhero-in"><p class="eyebrow">Tutorial centre · Amolapatty, Dibrugarh</p>' +
+      '<div class="wrap vhero-in"><p class="eyebrow">Coaching and Tuition Centre · Amolapatty, Dibrugarh</p>' +
       '<h1 id="hero-title" class="vdisplay">' + tl[0] + ' <em>' + tl[2] + ' <span class="scribble-wrap">' + tl[3] + '<svg class="scribble" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 10C45 3 85 14 135 7S235 4 297 9" pathLength="1"/></svg></span></em></h1>' +
-      '<p class="lead">Expert coaching for SEBA, CBSE and AHSEC students from Class' + NB + '6 to 12. Concepts, practice and doubt clearing in one place.</p>' +
+      '<p class="lead">Every solution under one roof: expert coaching and tuition for SEBA, CBSE and AHSEC students from Class' + NB + '6 to 12, with concepts, practice and doubt clearing in one place.</p>' +
       '<div class="vhero-cta"><a class="btn btn-primary btn-lg" href="courses.html">Explore courses' + icon('arrow') + '</a><a class="btn btn-ghost btn-lg" href="contact.html#enquiry">Enquire now</a>' +
-      '<p class="hand vhero-note" aria-hidden="true">drop in and say hello<svg viewBox="0 0 60 40" class="note-arrow" focusable="false"><path d="M4 6C22 2 44 8 52 30M52 30l-9-4M52 30l2-10"/></svg></p></div>' +
+      '</div>' +
       '<ul class="board-tags" aria-label="Boards we teach"><li>SEBA</li><li>CBSE</li><li>AHSEC</li></ul></div>' +
-      '<svg class="seal" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><path id="seal-ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" class="seal-bg"/><text class="seal-text"><textPath href="#seal-ring">SEBA · CBSE · AHSEC · DIBRUGARH · </textPath></text><text x="60" y="76" text-anchor="middle" class="seal-eps">ε</text></svg>' +
+      '<img class="seal" src="assets/img/logo-256.webp" alt="" width="144" height="144">' +
       '<button class="icon-btn vhero-pause" type="button" data-video-toggle aria-pressed="false" aria-label="Pause background video">' + icon('pause', 'i-pause') + icon('play', 'i-play') + '</button></section>' +
 
       posters(c) +
@@ -433,7 +434,7 @@
       '<section class="section section-tint" aria-labelledby="courses-title"><div class="wrap">' +
       '<div class="sec-row mb-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 md:mb-12">' + secHead('02', 'Our courses', 'Programmes built for results', '', 'courses-title') +
       '<a class="link-arrow" href="courses.html">View all courses' + icon('arrow') + '</a></div>' +
-      '<ul class="grid-cards">' + feat.map(courseCard).join('') + '</ul></div></section>' +
+      '<ul class="grid-cards">' + feat.map(function (x) { return courseCard(x); }).join('') + '</ul></div></section>' +
 
       '<section class="section" aria-labelledby="why-title"><div class="wrap grid gap-10 lg:grid-cols-12 lg:gap-16">' +
       '<div class="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">' + secHead('03', 'Why Epsilon', 'Marks follow when [[concepts are clear.]]', 'Learning that goes beyond the classroom: understand first, practise next, then test.', 'why-title') + '</div>' +
@@ -442,7 +443,7 @@
       (team.length ? '<section class="section section-tint" aria-labelledby="team-title"><div class="wrap">' +
         '<div class="sec-row mb-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 md:mb-12">' + secHead('04', 'Our team', 'Meet the people behind the results', '', 'team-title') +
         '<a class="link-arrow" href="team.html">Full faculty' + icon('arrow') + '</a></div>' +
-        '<ul class="grid-cards">' + team.map(teamCard).join('') + '</ul></div></section>' : '') +
+        '<ul class="grid-cards">' + team.map(function (x) { return teamCard(x); }).join('') + '</ul></div></section>' : '') +
 
       (d.testimonials.length ? '<section class="section band-dark on-dark" aria-labelledby="voices-title"><div class="wrap">' +
         secHead('05', 'Voices', 'What students & parents say', '', 'voices-title') +
@@ -455,8 +456,8 @@
     var dialogs = feat.map(function (x) { return courseDialog(c, x); }).join('') + team.map(teamDialog).join('');
     return shell(c, {
       key: 'home', file: 'index.html',
-      title: d.name + ' – SEBA, CBSE & AHSEC Coaching, ' + d.locality,
-      description: 'Tutorial centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE and AHSEC students, Class 6–12. Concept-first classes, weekly tests and doubt clearing.'
+      title: d.name + ' – Best Coaching Institute in ' + d.locality,
+      description: d.name + ' is a coaching and tuition centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE and AHSEC, Class 6–12. Concept-first classes and doubt clearing.'
     }, body, dialogs);
   }
 
@@ -475,11 +476,11 @@
       ['Do you conduct tests?', 'Yes. Regular chapter tests, monthly tests and mock board exams are part of every batch.'],
       ['Is there doubt-clearing support?', 'Yes. Students can ask questions in class and in dedicated doubt-clearing sessions.']
     ];
-    var body = pageHead(c, 'About us', 'About ' + d.name, 'A tutorial centre in ' + d.locality + ' where concepts come first.', 'the story so far') +
+    var body = pageHead(c, 'About us', 'About ' + d.name, 'A coaching and tuition centre in ' + d.locality + ' where concepts come first.', 'the story so far') +
       '<section class="section"><div class="wrap grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">' +
       '<div class="about-fig polaroid"><figure><span class="tape" aria-hidden="true"></span><div class="pol-img"><img src="assets/img/about.svg" alt="A lesson board at ' + esc(d.name) + ' with an epsilon on it" width="1200" height="900" decoding="async"></div><figcaption><span class="pol-title">where concepts come first</span></figcaption></figure></div>' +
-      '<div class="prose"><p class="eyebrow"><span class="num">01</span>Our story</p><h2>' + mk('A tutorial centre where [[concepts come first]]') + '</h2>' +
-      '<p>' + T(d.name + ' is a tutorial centre in ' + d.locality + ', ' + d.region + ', helping students of the SEBA, CBSE and AHSEC boards build strong foundations and score with confidence.') + '</p>' +
+      '<div class="prose"><p class="eyebrow"><span class="num">01</span>Our story</p><h2>' + mk('A coaching and tuition centre where [[concepts come first]]') + '</h2>' +
+      '<p>' + T(d.name + ' is a coaching and tuition centre in ' + d.locality + ', ' + d.region + ', helping students of the SEBA, CBSE and AHSEC boards build strong foundations and score with confidence.') + '</p>' +
       '<p>We believe that marks are a by-product of clear concepts. Our classes focus on understanding first, followed by regular practice, tests and personal doubt clearing, so every student has a complete solution under one roof.</p>' +
       '<ul class="ticks"><li>Concept-focused teaching for Class' + NB + '6 to 12</li><li>Board-wise and class-wise batches</li><li>Weekly tests, feedback and progress tracking</li><li>A friendly, supportive learning environment</li></ul>' +
       '<p><a class="btn btn-primary" href="courses.html">Explore our courses' + icon('arrow') + '</a></p></div></div></section>' +
@@ -503,8 +504,8 @@
 
     return shell(c, {
       key: 'about', file: 'about.html',
-      title: 'About ' + d.name + ' – Tutorial Centre in ' + d.locality,
-      description: 'About ' + d.name + ', a tutorial centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE and AHSEC students. Our story, values and how our classes work.',
+      title: 'About ' + d.name + ' – Coaching & Tuition in ' + d.locality,
+      description: 'About ' + d.name + ', a coaching and tuition centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE and AHSEC students. Our story, values and how our classes work.',
       ld: [crumbLd(c, 'About us', 'about.html')]
     }, body);
   }
@@ -550,7 +551,7 @@
     }
     return shell(c, {
       key: 'courses', file: 'courses.html',
-      title: 'Courses for Class 6–12 (SEBA, CBSE, AHSEC) | ' + d.name,
+      title: 'Coaching Courses, Class 6–12 | ' + d.name + ', ' + d.locality,
       description: 'Courses at ' + d.name + ', ' + d.locality + ': Foundation, Secondary, Higher Secondary (Science, Commerce, Arts), entrance prep, spoken English and test series.',
       ld: ld
     }, body, d.courses.map(function (x) { return courseDialog(c, x); }).join(''));
@@ -571,7 +572,7 @@
       ctaBand(c, 'Meet the teachers in person', 'Visit the centre, sit in on a class and find the right batch for your child.');
     return shell(c, {
       key: 'team', file: 'team.html',
-      title: 'Our Faculty | ' + d.name + ', ' + d.locality,
+      title: 'Expert Faculty | ' + d.name + ' Coaching, ' + d.locality,
       description: 'Meet the faculty of ' + d.name + ' in ' + d.locality + ': experienced teachers for Mathematics, Science, Commerce, English and more.',
       ld: [crumbLd(c, 'Our team', 'team.html')]
     }, body, d.team.map(teamDialog).join(''));
@@ -582,7 +583,7 @@
     var d = c.d;
     var body = pageHead(c, 'Contact', 'Contact us', d.slogan, 'we would love to meet you') +
       '<section class="section"><div class="wrap grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:items-start lg:gap-16">' +
-      '<div class="enquiry" id="enquiry"><h2>Send an enquiry</h2><p class="hand enquiry-note" aria-hidden="true">say hello, we reply on WhatsApp</p><p class="sec-intro">Fill in the details and your enquiry opens in WhatsApp, ready to send.</p>' +
+      '<div class="enquiry" id="enquiry"><h2>Send an enquiry</h2><p class="sec-intro">Fill in the details and your enquiry opens in WhatsApp, ready to send.</p>' +
       '<form id="enquiryForm" class="form" novalidate data-wa="' + c.waRaw + '">' +
       field('fname', 'Student name', '<input id="fname" name="name" type="text" autocomplete="name" required aria-required="true" placeholder="Full name…" maxlength="80">', 'Enter the student’s name.') +
       field('fphone', 'Phone number', '<input id="fphone" name="phone" type="tel" inputmode="tel" autocomplete="tel" spellcheck="false" required aria-required="true" placeholder="+91 98765 43210" maxlength="20">', 'Enter a valid phone number with at least 10 digits.') +
@@ -610,7 +611,7 @@
       '</aside></div></section>';
     return shell(c, {
       key: 'contact', file: 'contact.html',
-      title: 'Contact & Enquiry | ' + d.name + ', ' + d.locality,
+      title: 'Contact ' + d.name + ' – Coaching in ' + d.locality,
       description: 'Contact ' + d.name + ' in Amolapatty, ' + d.locality + '. Call ' + d.phone + ' or message us on WhatsApp for batches, timings and admissions.',
       ld: [crumbLd(c, 'Contact', 'contact.html')]
     }, body);

@@ -240,13 +240,10 @@
   .vhero .btn-ghost:hover { background: #fff; color: var(--ink); }
   .vhero .board-tags li { border-color: rgb(255 255 255 / 0.4); color: #e8ecff; }
   .hand, .pol-title { font-family: var(--hand); font-weight: 600; }
-  .vhero-note { display: none; align-items: flex-start; gap: 0.25rem; font-size: 1.75rem; color: #ffd9a8; transform: rotate(-4deg); margin-left: 0.5rem; }
   .note-arrow { width: 3rem; height: 2rem; margin-top: 0.9rem; fill: none; stroke: #ffd9a8; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transform: scaleX(-1) rotate(-20deg); }
+  .vhero-note { display: none; align-items: flex-start; gap: 0.25rem; font-size: 1.75rem; color: #ffd9a8; transform: rotate(-4deg); margin-left: 0.5rem; }
   @media (min-width: 40rem) { .vhero-note { display: flex; } }
-  .seal { display: none; position: absolute; z-index: 1; right: clamp(1.5rem, 7vw, 7rem); top: 38%; width: clamp(6.5rem, 11vw, 9rem); height: auto; }
-  .seal-bg { fill: var(--orange); }
-  .seal-text { font: 600 10.5px var(--sans); letter-spacing: 0.16em; fill: #fff; }
-  .seal-eps { font: italic 500 46px var(--serif); fill: #fff; }
+  .seal { display: none; position: absolute; z-index: 1; right: clamp(1.5rem, 7vw, 7rem); top: 38%; width: clamp(6.5rem, 11vw, 9rem); height: auto; aspect-ratio: 1; border-radius: 50%; box-shadow: 0 8px 30px rgb(0 0 0 / 0.35); }
   @media (min-width: 56rem) { .seal { display: block; } }
   .vhero-pause { position: absolute; z-index: 2; right: var(--gutter); bottom: 1rem; background: rgb(11 18 53 / 0.55); border-color: rgb(255 255 255 / 0.5); color: #fff; }
   .vhero-pause:hover { background: #fff; color: var(--ink); }
@@ -408,7 +405,6 @@
   .note-card:nth-child(1) { --nr: -0.8deg; }
   .note-card:nth-child(2) { --nr: 0.8deg; }
   .filter-note, .enquiry-note { display: block; margin-bottom: 0.75rem; font-size: 1.6rem; line-height: 1; color: var(--orange-d); transform: rotate(-2deg); transform-origin: left; }
-  .enquiry-note { margin-top: 0.5rem; }
   .filter-note { display: none; }
   @media (min-width: 48rem) { .filter-note { display: block; text-align: right; margin: -0.5rem 0 0.5rem; } }
   .card-person { overflow: visible; rotate: var(--pr, 0deg); transition: rotate 0.25s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
@@ -525,6 +521,8 @@
   .foot-h { margin-bottom: 0.9rem; font: 600 0.75rem/1.4 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #a9bcff; }
   .site-footer li a, .site-footer li span.row-ico { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2rem; padding-block: 0.2rem; }
   .foot-contact { margin-top: 0.75rem; }
+  .foot-bottom .credit a { display: inline-block; padding-block: 0.5rem; color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+  .foot-bottom .credit a:hover { color: #ffb48f; }
   .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-block: 1.25rem 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.18); font-size: 0.875rem; color: #b9c4ee; }
 
   .dock {

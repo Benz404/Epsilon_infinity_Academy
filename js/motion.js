@@ -55,10 +55,9 @@
       if (has('.vhero-cta')) tl.from('.vhero-cta > .btn', { y: 18, opacity: 0, duration: 0.6, stagger: 0.1 }, '-=0.55');
       if (has('.vhero-note')) tl.from('.vhero-note', { opacity: 0, rotate: -12, y: 10, duration: 0.7 }, '-=0.3');
       if (has('.board-tags')) tl.from('.board-tags li', { y: 12, opacity: 0, duration: 0.5, stagger: 0.07 }, '-=0.6');
-      if (has('.seal')) tl.from('.seal', { scale: 0, rotate: -120, duration: 1.1, ease: 'back.out(1.6)' }, '-=0.9');
+      if (has('.seal')) tl.from('.seal', { scale: 0, opacity: 0, duration: 0.9, ease: 'back.out(1.6)' }, '-=0.9');
       if (hasST) {
         gsap.to('.vhero-video', { yPercent: 10, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
-        if (has('.seal')) gsap.to('.seal', { rotate: '+=160', ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
       }
     }
 
