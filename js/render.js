@@ -123,7 +123,7 @@
     var o = {
       '@type': ['EducationalOrganization', 'LocalBusiness'],
       name: d.name,
-      description: 'Coaching and tuition centre for SEBA, CBSE and AHSEC students from Class 6 to 12 in Amolapatty, Dibrugarh, Assam.',
+      description: 'Coaching and tuition centre for SEBA, CBSE and AHSEC students, with JEE and NEET foundation, from Class 6 to 12 in Amolapatty, Dibrugarh, Assam.',
       alternateName: [d.name + ' Dibrugarh', 'Best coaching institute in ' + d.locality],
       slogan: d.tagline,
       telephone: '+' + c.phoneRaw,
@@ -211,7 +211,7 @@
       (d.timings ? '<li><span class="row-ico">' + icon('clock') + T(d.timings) + '</span></li>' : '') +
       '</ul></address></div>' +
       '</div>' +
-      '<div class="foot-bottom"><p>&copy;' + NB + c.year + ' ' + esc(d.name) + '. All rights reserved.</p><p>SEBA · CBSE · AHSEC · Dibrugarh</p><p class="credit">Created by <a href="https://banajitrajbongshi.netlify.app/" target="_blank" rel="noopener noreferrer">Benz<span class="sr-only"> (opens in a new tab)</span></a></p></div>' +
+      '<div class="foot-bottom"><p>&copy;' + NB + c.year + ' ' + esc(d.name) + '. All rights reserved.</p><p class="credit">Created by <a href="https://banajitrajbongshi.netlify.app/" target="_blank" rel="noopener noreferrer">Benz<span class="sr-only"> (opens in a new tab)</span></a></p><p class="foot-boards">SEBA · CBSE · AHSEC · Dibrugarh</p></div>' +
       '</div></footer>\n' +
       '<nav class="dock" aria-label="Quick contact">' +
       '<a href="' + c.tel + '">' + icon('phone') + '<span>Call</span></a>' +
@@ -408,7 +408,7 @@
       '<div class="vhero-media" aria-hidden="true"><video class="vhero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" width="1280" height="720"><source src="assets/video/success-loop.mp4" type="video/mp4"></video><div class="vhero-shade"></div></div>' +
       '<div class="wrap vhero-in"><p class="eyebrow">Coaching and Tuition Centre · Amolapatty, Dibrugarh</p>' +
       '<h1 id="hero-title" class="vdisplay">' + tl[0] + ' <em>' + tl[2] + ' <span class="scribble-wrap">' + tl[3] + '<svg class="scribble" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 10C45 3 85 14 135 7S235 4 297 9" pathLength="1"/></svg></span></em></h1>' +
-      '<p class="lead">Every solution under one roof: expert coaching and tuition for SEBA, CBSE and AHSEC students from Class' + NB + '6 to 12, with concepts, practice and doubt clearing in one place.</p>' +
+      '<p class="lead">The best coaching and tuition centre in ' + esc(d.locality) + ' for SEBA, CBSE and AHSEC students from Class' + NB + '6 to 12, with concepts, practice and doubt clearing in one place.</p>' +
       '<div class="vhero-cta"><a class="btn btn-primary btn-lg" href="courses.html">Explore courses' + icon('arrow') + '</a><a class="btn btn-ghost btn-lg" href="contact.html#enquiry">Enquire now</a>' +
       '</div>' +
       '<ul class="board-tags" aria-label="Boards we teach"><li>SEBA</li><li>CBSE</li><li>AHSEC</li></ul></div>' +
@@ -457,7 +457,7 @@
     return shell(c, {
       key: 'home', file: 'index.html',
       title: d.name + ' – Best Coaching Institute in ' + d.locality,
-      description: d.name + ' is a coaching and tuition centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE and AHSEC, Class 6–12. Concept-first classes and doubt clearing.'
+      description: d.name + ': coaching and tuition centre in Amolapatty, ' + d.locality + ' for SEBA, CBSE, AHSEC, JEE and NEET foundation, Class 6–12.'
     }, body, dialogs);
   }
 

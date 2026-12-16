@@ -521,9 +521,10 @@
   .foot-h { margin-bottom: 0.9rem; font: 600 0.75rem/1.4 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #a9bcff; }
   .site-footer li a, .site-footer li span.row-ico { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2rem; padding-block: 0.2rem; }
   .foot-contact { margin-top: 0.75rem; }
+  @media (min-width: 48rem) { .foot-bottom { grid-template-columns: 1fr auto 1fr; align-items: center; text-align: left; justify-items: start; } .foot-bottom .credit { justify-self: center; } .foot-bottom .foot-boards { justify-self: end; text-align: right; } }
   .foot-bottom .credit a { display: inline-block; padding-block: 0.5rem; color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
   .foot-bottom .credit a:hover { color: #ffb48f; }
-  .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-block: 1.25rem 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.18); font-size: 0.875rem; color: #b9c4ee; }
+  .foot-bottom { display: grid; justify-items: center; gap: 0.25rem; text-align: center; margin-top: clamp(2.5rem, 6vw, 4rem); padding-block: 1.25rem 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.18); font-size: 0.875rem; color: #b9c4ee; }
 
   .dock {
     position: fixed; z-index: 40; inset-inline: 0; bottom: 0; display: grid; grid-template-columns: repeat(3, 1fr);
