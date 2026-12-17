@@ -54,19 +54,19 @@
   ],
   "hero": [
     {
-      "img": "assets/img/hero-1.svg",
-      "alt": "Students in a concept class at Epsilon Academy",
-      "title": "Concept classes",
+      "img": "assets/img/uploads/hero-concept-classes-mxrwohip.jpg",
+      "alt": "All faculties at Epsilon Academy",
+      "title": "Teachers Day Celebration",
       "text": "Chapter-wise teaching with worked examples, diagrams and in-class practice."
     },
     {
-      "img": "assets/img/hero-2.svg",
+      "img": "assets/img/uploads/hero-weekly-tests-mxrwpeuk.jpg",
       "alt": "A weekly test in progress at Epsilon Academy",
       "title": "Weekly tests",
       "text": "Board-pattern papers and honest feedback after every test."
     },
     {
-      "img": "assets/img/hero-3.svg",
+      "img": "assets/img/uploads/hero-doubt-clearing-mxrwpmw2.jpg",
       "alt": "A teacher clearing a student's doubt at Epsilon Academy",
       "title": "Doubt clearing",
       "text": "Dedicated hours for questions, so no student is left behind."
