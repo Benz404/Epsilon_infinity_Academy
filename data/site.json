@@ -317,7 +317,7 @@
       "subject": "Mathematics",
       "qual": "Mathematics Graduate",
       "exp": "10+ years",
-      "img": "assets/img/uploads/team-faculty-name-1-mxrwknib.jpg",
+      "img": "assets/img/uploads/team-niddad-jaffri-mxus10yk.jpg",
       "bio": "Leads Epsilon Academy with a simple belief: when concepts are clear, marks follow. Specialises in Class 9–12 Mathematics.",
       "skills": [
         "Algebra",
@@ -332,7 +332,7 @@
       "subject": "Physics",
       "qual": "M.Sc. Physics",
       "exp": "8+ years",
-      "img": "assets/img/team-2.svg",
+      "img": "assets/img/uploads/team-faculty-name-2-mxus16xr.jpg",
       "bio": "Makes physics intuitive with real-life examples and plenty of numerical practice for boards and entrance exams.",
       "skills": [
         "Mechanics",
@@ -347,7 +347,7 @@
       "subject": "Chemistry",
       "qual": "M.Sc. Chemistry",
       "exp": "7+ years",
-      "img": "assets/img/team-3.svg",
+      "img": "assets/img/uploads/team-faculty-name-3-mxus1axn.jpg",
       "bio": "Breaks organic, inorganic and physical chemistry into easy patterns that students actually remember.",
       "skills": [
         "Organic",
@@ -362,7 +362,7 @@
       "subject": "Biology & Science",
       "qual": "M.Sc. Zoology, B.Ed.",
       "exp": "6+ years",
-      "img": "assets/img/team-4.svg",
+      "img": "assets/img/uploads/team-faculty-name-4-mxus1ese.jpg",
       "bio": "Brings life sciences alive with diagrams, models and memory techniques for Class 8–12.",
       "skills": [
         "Class 8–10 Science",
@@ -377,7 +377,7 @@
       "subject": "Commerce",
       "qual": "M.Com., B.Ed.",
       "exp": "6+ years",
-      "img": "assets/img/team-5.svg",
+      "img": "assets/img/uploads/team-faculty-name-5-mxus1iuw.jpg",
       "bio": "Makes accountancy, business studies and economics simple with solved examples and regular practice.",
       "skills": [
         "Accountancy",
@@ -392,13 +392,123 @@
       "subject": "English & Social Science",
       "qual": "M.A. English, B.Ed.",
       "exp": "5+ years",
-      "img": "assets/img/team-6.svg",
+      "img": "assets/img/uploads/team-faculty-name-6-mxus1mk2.jpg",
       "bio": "Helps students write better, speak with confidence and understand history and civics beyond rote learning.",
       "skills": [
         "Spoken English",
         "Grammar",
         "Social Science"
       ]
+    },
+    {
+      "id": "tmxus1pyhwzp",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus26yf.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus1t985kw",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus2al3.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus1w9cbx0",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus2gs0.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2kni4d6",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus3dmh.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2mw6hzd",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus3j8m.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2p9tp77",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus3ngk.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2rdle6z",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus3r3m.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2t57h4s",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus3zv4.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus2uv885f",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus43qm.jpg",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "id": "tmxus47afpqm",
+      "name": "New faculty",
+      "role": "Faculty",
+      "subject": "",
+      "qual": "",
+      "exp": "",
+      "img": "assets/img/uploads/team-new-faculty-mxus4ack.jpg",
+      "bio": "",
+      "skills": []
     }
   ],
   "testimonials": [
