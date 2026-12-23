@@ -326,24 +326,149 @@
       ]
     },
     {
-      "id": "t2",
-      "name": "Faculty Name 2",
-      "role": "Senior Faculty",
-      "subject": "Physics",
-      "qual": "M.Sc. Physics",
-      "exp": "8+ years",
-      "img": "assets/img/uploads/team-faculty-name-2-mxus16xr.jpg",
-      "bio": "Makes physics intuitive with real-life examples and plenty of numerical practice for boards and entrance exams.",
+      "id": "t5",
+      "name": "Saurav Jyoti Baruah",
+      "role": "Faculty",
+      "subject": "Mathematics",
+      "qual": "M.A education -Dibrugarh University ,M.Sc Maths - kkhsou, B.ed",
+      "exp": "6+ years",
+      "img": "assets/img/uploads/team-faculty-name-5-mxus1iuw.jpg",
+      "bio": "Makes accountancy, business studies and economics simple with solved examples and regular practice.",
       "skills": [
-        "Mechanics",
-        "Electromagnetism",
-        "Numericals"
+        "Mathematics"
+      ]
+    },
+    {
+      "id": "tmxus2mw6hzd",
+      "name": "Jerifa mullah",
+      "role": "Faculty",
+      "subject": "Logic and philosophy",
+      "qual": "BA LLB (DU)",
+      "exp": "5+",
+      "img": "assets/img/uploads/team-new-faculty-mxus3j8m.jpg",
+      "bio": "",
+      "skills": [
+        "Logic and Philosophy",
+        "Propositions",
+        "Inference",
+        "Syllogism",
+        "Symbolic Logic",
+        "Induction",
+        "Indian Philosophy",
+        "Ethics"
+      ]
+    },
+    {
+      "id": "tmxus2kni4d6",
+      "name": "Sabana Khanam",
+      "role": "Faculty",
+      "subject": "Social Science, Political Science, Sociology, Education",
+      "qual": "M.A in Political Science from Dibrugarh University",
+      "exp": "5+ Years",
+      "img": "assets/img/uploads/team-new-faculty-mxus3dmh.jpg",
+      "bio": "Dedicated and passionate teacher with experience in teaching students with patience, creativity, and a strong focus on building their concepts and confidence.",
+      "skills": [
+        "Social Science",
+        "Political Science",
+        "Sociology",
+        "Education"
+      ]
+    },
+    {
+      "id": "tmxus2uv885f",
+      "name": "Deeptangshu Chetia Phukan",
+      "role": "Faculty",
+      "subject": "Physics",
+      "qual": "M.tech in Petroleum Technology from Dibrugarh University",
+      "exp": "5+ years",
+      "img": "assets/img/uploads/team-new-faculty-mxus43qm.jpg",
+      "bio": "A strong foundation in Mechanical Engineering has been acquired, along with teaching experience in Physics and technical instruction in Electric Vehicle (EV) technology at Dibrugarh Polytechnic. Emphasis is placed on conceptual clarity, practical learning, and the application of theoretical knowledge to real-world engineering challenges",
+      "skills": [
+        "Physics mechanics",
+        "electromagnitism",
+        "kinematics",
+        "laws of motion"
+      ]
+    },
+    {
+      "id": "tmxus1w9cbx0",
+      "name": "Shiwani Chaudhary",
+      "role": "Faculty",
+      "subject": "Hindi",
+      "qual": "Masters in Arts",
+      "exp": "5+ Years",
+      "img": "assets/img/uploads/team-new-faculty-mxus2gs0.jpg",
+      "bio": "Worked as a Substitute Teacher at NIS School for 5 months, gaining experience in classroom management, student engagement, lesson delivery, and maintaining a positive learning environment.",
+      "skills": [
+        "Hindi Literature",
+        "Hindi Grammar",
+        "Reading and Writing Skills",
+        "Creative Writing",
+        "School-Level Hindi Teaching"
+      ]
+    },
+    {
+      "id": "tmxus2t57h4s",
+      "name": "R.A.K",
+      "role": "Faculty",
+      "subject": "Biology and science",
+      "qual": "MSc in life sciences (Dibrugarh University)",
+      "exp": "5+ Years",
+      "img": "assets/img/uploads/team-new-faculty-mxus3zv4.jpg",
+      "bio": "Biology & Science faculty (M.Sc. Life Sciences) with multi-year coaching and SIP experience—driving Board excellence, NEET & Olympiad mastery, 30+ student batches, custom DPPs, and tech-enabled instruction.",
+      "skills": [
+        "human physiology",
+        "plant physiology",
+        "molecular biology",
+        "genetics"
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "Shreshtha Buragohain",
+      "role": "Faculty",
+      "subject": "English",
+      "qual": "Bachelor of Computer Application",
+      "exp": "5+ years",
+      "img": "assets/img/uploads/team-faculty-name-2-mxus16xr.jpg",
+      "bio": "",
+      "skills": [
+        "English",
+        "Proficiency"
+      ]
+    },
+    {
+      "id": "t4",
+      "name": "Gaurav Mali",
+      "role": "Faculty",
+      "subject": "Computer Science",
+      "qual": "MCA (Gold Medalist), D.U",
+      "exp": "5+ years",
+      "img": "assets/img/uploads/team-faculty-name-4-mxus1ese.jpg",
+      "bio": "",
+      "skills": [
+        "Artificial Intelligence",
+        "Deep Learning"
+      ]
+    },
+    {
+      "id": "tmxus1pyhwzp",
+      "name": "KARAN SINGH VIRDI",
+      "role": "Faculty",
+      "subject": "Maths, Advanced Maths, BMST",
+      "qual": "B.Sc in Mathematics",
+      "exp": "5+ Years",
+      "img": "assets/img/uploads/team-new-faculty-mxus26yf.jpg",
+      "bio": "",
+      "skills": [
+        "Plane Geometry",
+        "Algebra"
       ]
     },
     {
       "id": "t3",
       "name": "Faculty Name 3",
-      "role": "Senior Faculty",
+      "role": "Faculty",
       "subject": "Chemistry",
       "qual": "M.Sc. Chemistry",
       "exp": "7+ years",
@@ -353,36 +478,6 @@
         "Organic",
         "Physical",
         "Practical guidance"
-      ]
-    },
-    {
-      "id": "t4",
-      "name": "Faculty Name 4",
-      "role": "Faculty",
-      "subject": "Biology & Science",
-      "qual": "M.Sc. Zoology, B.Ed.",
-      "exp": "6+ years",
-      "img": "assets/img/uploads/team-faculty-name-4-mxus1ese.jpg",
-      "bio": "Brings life sciences alive with diagrams, models and memory techniques for Class 8–12.",
-      "skills": [
-        "Class 8–10 Science",
-        "Biology XI–XII",
-        "Diagrams"
-      ]
-    },
-    {
-      "id": "t5",
-      "name": "Faculty Name 5",
-      "role": "Faculty",
-      "subject": "Commerce",
-      "qual": "M.Com., B.Ed.",
-      "exp": "6+ years",
-      "img": "assets/img/uploads/team-faculty-name-5-mxus1iuw.jpg",
-      "bio": "Makes accountancy, business studies and economics simple with solved examples and regular practice.",
-      "skills": [
-        "Accountancy",
-        "Economics",
-        "Business Studies"
       ]
     },
     {
@@ -401,17 +496,6 @@
       ]
     },
     {
-      "id": "tmxus1pyhwzp",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus26yf.jpg",
-      "bio": "",
-      "skills": []
-    },
-    {
       "id": "tmxus1t985kw",
       "name": "New faculty",
       "role": "Faculty",
@@ -419,39 +503,6 @@
       "qual": "",
       "exp": "",
       "img": "assets/img/uploads/team-new-faculty-mxus2al3.jpg",
-      "bio": "",
-      "skills": []
-    },
-    {
-      "id": "tmxus1w9cbx0",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus2gs0.jpg",
-      "bio": "",
-      "skills": []
-    },
-    {
-      "id": "tmxus2kni4d6",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus3dmh.jpg",
-      "bio": "",
-      "skills": []
-    },
-    {
-      "id": "tmxus2mw6hzd",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus3j8m.jpg",
       "bio": "",
       "skills": []
     },
@@ -468,47 +519,30 @@
     },
     {
       "id": "tmxus2rdle6z",
-      "name": "New faculty",
+      "name": "Unmilita Dowerah",
       "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
+      "subject": "Chemistry",
+      "qual": "M Sc from The Assam Kaziranga University",
+      "exp": "5+",
       "img": "assets/img/uploads/team-new-faculty-mxus3r3m.jpg",
       "bio": "",
-      "skills": []
-    },
-    {
-      "id": "tmxus2t57h4s",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus3zv4.jpg",
-      "bio": "",
-      "skills": []
-    },
-    {
-      "id": "tmxus2uv885f",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
-      "qual": "",
-      "exp": "",
-      "img": "assets/img/uploads/team-new-faculty-mxus43qm.jpg",
-      "bio": "",
-      "skills": []
+      "skills": [
+        "Inorganic Chemistry",
+        "Organic Chemistry"
+      ]
     },
     {
       "id": "tmxus47afpqm",
-      "name": "New faculty",
-      "role": "Faculty",
-      "subject": "",
+      "name": "Dr. Kayanat",
+      "role": "Guest Faculty",
+      "subject": "Biology",
       "qual": "",
-      "exp": "",
+      "exp": "7+ Years",
       "img": "assets/img/uploads/team-new-faculty-mxus4ack.jpg",
       "bio": "",
-      "skills": []
+      "skills": [
+        "Biology"
+      ]
     }
   ],
   "testimonials": [
