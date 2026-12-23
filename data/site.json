@@ -481,17 +481,15 @@
     },
     {
       "id": "t3",
-      "name": "Faculty Name 3",
+      "name": "Richi Boruah",
       "role": "Faculty",
-      "subject": "Chemistry",
-      "qual": "M.Sc. Chemistry",
-      "exp": "7+ years",
+      "subject": "MATHEMATICS",
+      "qual": "M.SC in MATHEMATICS FROM ASSAM SCIENCE AND TECHNOLOGY UNIVERSITY",
+      "exp": "5+ years",
       "img": "assets/img/uploads/team-faculty-name-3-mxus1axn.jpg",
-      "bio": "Breaks organic, inorganic and physical chemistry into easy patterns that students actually remember.",
+      "bio": "Dedicated educator with years of experience fostering and engaging and inclusive learning environment.",
       "skills": [
-        "Organic",
-        "Physical",
-        "Practical guidance"
+        "MECHANICS"
       ]
     },
     {
