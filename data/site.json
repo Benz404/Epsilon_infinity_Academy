@@ -452,6 +452,20 @@
       ]
     },
     {
+      "id": "tmxus2rdle6z",
+      "name": "Unmilita Dowerah",
+      "role": "Faculty",
+      "subject": "Chemistry",
+      "qual": "M Sc from The Assam Kaziranga University",
+      "exp": "5+",
+      "img": "assets/img/uploads/team-new-faculty-mxus3r3m.jpg",
+      "bio": "",
+      "skills": [
+        "Inorganic Chemistry",
+        "Organic Chemistry"
+      ]
+    },
+    {
       "id": "tmxus1pyhwzp",
       "name": "KARAN SINGH VIRDI",
       "role": "Faculty",
@@ -516,20 +530,6 @@
       "img": "assets/img/uploads/team-new-faculty-mxus3ngk.jpg",
       "bio": "",
       "skills": []
-    },
-    {
-      "id": "tmxus2rdle6z",
-      "name": "Unmilita Dowerah",
-      "role": "Faculty",
-      "subject": "Chemistry",
-      "qual": "M Sc from The Assam Kaziranga University",
-      "exp": "5+",
-      "img": "assets/img/uploads/team-new-faculty-mxus3r3m.jpg",
-      "bio": "",
-      "skills": [
-        "Inorganic Chemistry",
-        "Organic Chemistry"
-      ]
     },
     {
       "id": "tmxus47afpqm",
